@@ -111,6 +111,12 @@ header{position:sticky;top:0;z-index:50;background:rgba(11,11,13,.92);backdrop-f
 .ms .k{font-family:'Space Grotesk',sans-serif;color:var(--yellow);font-size:14px;margin-bottom:28px}
 .ms h3{font-size:26px;margin-bottom:12px}
 .ms p{color:var(--soft);font-size:15px}
+.ms.six{grid-template-columns:repeat(3,1fr)}
+.ms.six div:nth-child(4){border-left:0}
+.ms.six div:nth-child(n+4){border-top:1px solid var(--line)}
+.sess{display:flex;flex-wrap:wrap;gap:8px;margin-top:28px}
+.sess span{font-size:14px;font-weight:600;border:1px solid var(--line);border-radius:999px;padding:9px 15px;color:var(--soft)}
+.sess span.new{border-color:var(--yellow);color:var(--cream)}
 .src{font-size:12px;color:var(--mute);margin-top:20px}
 
 /* tickets */
@@ -167,6 +173,10 @@ footer{border-top:1px solid var(--line);padding:72px 0 40px}
 .reveal.on{opacity:1;transform:none}
 
 @media (max-width:1080px){
+ .ms.six{grid-template-columns:1fr 1fr}
+ .ms.six div{border-left:1px solid var(--line)!important;border-top:1px solid var(--line)}
+ .ms.six div:nth-child(odd){border-left:0!important}
+ .ms.six div:nth-child(-n+2){border-top:0}
  .links{display:none;position:absolute;top:72px;left:0;right:0;flex-direction:column;align-items:flex-start;background:var(--bg);padding:24px 32px;border-bottom:1px solid var(--line)}
  .links.open{display:flex}
  .burger{display:block}
@@ -268,13 +278,15 @@ footer{border-top:1px solid var(--line);padding:72px 0 40px}
    <div><p class="label y">Why 2027</p><h2 class="disp">From blueprints to building</h2></div>
    <p>The rules, the infrastructure and the new money are being decided now, at European level. The Forum brings those building them to Milan, in the same room as Italy’s banks, institutions and capital.</p>
   </div>
-  <div class="ms reveal">
+  <div class="ms six reveal">
    <div><p class="k">01</p><h3 class="disp">Digital euro</h3><p>Political agreement between Parliament and Council on 10 December 2026. A pilot is expected in 2027.</p></div>
    <div><p class="k">02</p><h3 class="disp">Bank stablecoins</h3><p>37 European banks began rolling out a euro stablecoin in December 2026.</p></div>
    <div><p class="k">03</p><h3 class="disp">Pontes</h3><p>Live since 21 September 2026: settlement in central bank money for tokenised assets. 2027 is its first full year.</p></div>
    <div><p class="k">04</p><h3 class="disp">Piazza Affari</h3><p>On 9 December 2026 a €100m digital green bond by Cassa Depositi e Prestiti became the first instrument in Borsa Italiana’s Euronext Digital Register.</p></div>
+   <div><p class="k">05</p><h3 class="disp">MiCA in force</h3><p>Since 1 July 2026 only authorised firms can offer crypto services in the EU. In Italy, Consob and the Bank of Italy have cleared nine, from exchanges to a bank.</p></div>
+   <div><p class="k">06</p><h3 class="disp">Appia</h3><p>Standards and governance for Europe’s tokenised ecosystem, to be written together by 2028.</p></div>
   </div>
-  <p class="src">Sources: Council of the EU, 10 Dec 2026; Cointelegraph, 8 Dec 2026; ECB; Teleborsa and Euroborsa, 10 Dec 2026</p>
+  <p class="src">Sources: Council of the EU, 10 Dec 2026; Cointelegraph, 8 Dec 2026; ECB; Teleborsa and Euroborsa, 10 Dec 2026; ESMA, 17 Apr 2026; Consob and Bank of Italy, 30 Jun 2026; P. Cipollone, Oct 2026</p>
  </div>
 </section>
 
@@ -289,6 +301,8 @@ footer{border-top:1px solid var(--line);padding:72px 0 40px}
    <div class="d img reveal"><img src="img/dinner.jpg" alt=""><div class="c"><p class="k">3 November</p><h3 class="disp">The dinner</h3><p>Speakers, partners and a few guests around one table, the night before the Forum.</p></div></div>
    <div class="d img reveal"><img src="img/milan1.jpg" alt=""><div class="c"><p class="k">4 November</p><h3 class="disp">The Forum</h3><p>A full afternoon of keynotes and panels in English at Palazzo Mezzanotte, the home of Borsa Italiana. Then the institutional cocktail.</p></div></div>
   </div>
+  <p class="label" style="margin-top:40px">On stage on 4 November</p>
+  <div class="sess"><span>Digital euro and payments</span><span>Bank stablecoins</span><span>Tokenisation, Pontes and Appia</span><span class="new">Crypto markets after MiCA: exchanges, custodians and banks</span></div>
   <p class="note">After the Forum: a white paper on digital finance in Europe, edited with the Sandwich Club research centre.</p>
  </div>
 </section>
